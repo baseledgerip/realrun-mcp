@@ -2,6 +2,8 @@
 
 <img src="assets/realrun-icon-400.png" alt="RealRun logo" width="96" height="96">
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-baseledgerip-realrun-mcp-faad7e8b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-baseledgerip-realrun-mcp-faad7e8b)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/baseledgerip/realrun-mcp)
 
 
